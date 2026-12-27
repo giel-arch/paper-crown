@@ -1,0 +1,13 @@
+{
+    "name": "paper-crown",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "A tiny writing contest where a Pollinations AI judge scores wit, persuasion and craft.",
+    "scripts": {
+        "start": "node scripts/serve.mjs",
+        "test": "node --test test/*.test.js",
+        "screenshot": "node scripts/screenshot.mjs"
+    },
+    "license": "MIT"
+}
